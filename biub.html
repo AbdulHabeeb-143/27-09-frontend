@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <img id="myImage" src="1.jpg" style="width:100px">
+    <button onclick="change()">click me</button>
+    <script>
+        function change(){
+            let image = document.getElementById('myImage');
+            if (image.src.match("1.jpg")){
+                image.src="2.jpg";
+            } else {
+                image.src="1.jpg";
+            }
+        }
+    </script>
+</body>
+</html>
